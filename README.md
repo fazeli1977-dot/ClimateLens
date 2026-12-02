@@ -161,7 +161,7 @@ Open an issue to discuss major changes, then submit a pull request with a clear 
 
 ## License
 
-No `LICENSE` file is present in this repository, and no license terms are specified. License information is therefore missing; until a license is added by the owner, default copyright protections apply. Users should contact the repository owner before reuse or redistribution.
+This project is distributed under the MIT License. See [LICENSE](LICENSE).
 
 ## Developer
 
